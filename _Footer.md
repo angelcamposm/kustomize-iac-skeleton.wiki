@@ -1,1 +1,3 @@
-FOOTER
+Author: @angelcamposm
+
+License: MIT

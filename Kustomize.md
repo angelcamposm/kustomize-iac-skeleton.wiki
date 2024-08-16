@@ -4,4 +4,4 @@
 
 Kustomize uses overlays, which are directories that contain customized YAML files. Overlays can be used to customize existing Kubernetes objects or to add new objects.
 
-![header_templates](https://github.com/angelcamposm/kustomize-iac-skeleton/wiki/blob/master/img/header_templates.png)
+![header_templates](img/header_templates.png)

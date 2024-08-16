@@ -4,4 +4,4 @@
 
 Kustomize uses overlays, which are directories that contain customized YAML files. Overlays can be used to customize existing Kubernetes objects or to add new objects.
 
-<img src="img/header_templates.png" alt="kustomize template"></img>
+<img src="img/header_templates.png" alt="kustomize template" height="600"></img>

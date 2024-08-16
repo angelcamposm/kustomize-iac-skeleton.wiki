@@ -1,7 +1,7 @@
 * [Basic usage](#usage)
-	- [Build](https://github.com/angelcamposm/kustomize-iac-skeleton/wiki/MakeBuild.md)
-    - [Clean](#clean)
-	- [Format](#format-yaml-resources)
-	- [Lint](#lint-project-resources)
-	- [Scan](#security-scan)
-	- [Validate](#validate-resources)
+	- [[Build]]
+    - [[Clean]]
+	- [[Format]]
+	- [[Lint]]
+	- [[Scan]]
+	- [[Validate]]

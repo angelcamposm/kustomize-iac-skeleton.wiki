@@ -1,4 +1,4 @@
-* [[Benefits-of-kustomize]]
+* [[Benefits of kustomize]]
 * [[Requirements]]
 * Basic usage
 	- [[Build]]

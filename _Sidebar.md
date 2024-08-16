@@ -1,1 +1,7 @@
--TEST
+* [Basic usage](#usage)
+	- [Build](#build-resources)
+    - [Clean](#clean)
+	- [Format](#format-yaml-resources)
+	- [Lint](#lint-project-resources)
+	- [Scan](#security-scan)
+	- [Validate](#validate-resources)

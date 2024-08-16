@@ -1,4 +1,6 @@
-* [Basic usage](#usage)
+* [[Benefits-of-kustomize]]
+* [[Requirements]]
+* Basic usage
 	- [[Build]]
     - [[Clean]]
 	- [[Format]]

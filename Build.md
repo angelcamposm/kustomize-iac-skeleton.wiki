@@ -1,10 +1,10 @@
-For build all overlays, you can execute `make build` command. We use [kustomize](https://github.com/kubernetes-sigs/kustomize) tool under the hood.
+To generate all overlays, simply run the `make build` command. This command leverages the [kustomize](https://github.com/kubernetes-sigs/kustomize) tool to manage the configurations effectively.
 
-```shell
+```bash
 make build
 ```
 
-This command will launch a build process that will build all the overlays present in the `overlays/` directory and store the generated resources in the `config/` directory.
+When this command is executed, it will initiate a process to compile all the overlays located in the 'overlays/' directory and then place the resulting resources in the 'config/' directory.
 
 ```text
 Check for installed tools
@@ -13,12 +13,12 @@ Check for installed tools
 Build all overlays for the project
 
 Building DEV overlay
- - Create config directory for DEV overlay
+ - Create a config directory for the DEV overlay
  - Running kustomize build on dev overlay
 
 
 Building PRO overlay
- - Create config directory for PRO overlay
+ - Create a config directory for the PRO overlay
  - Running kustomize build on pro overlay
 
 >>> build process finished <<<

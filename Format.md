@@ -1,4 +1,4 @@
-You can run code formatters to format YAML files to a standarized format. We use [yamlfmt](https://github.com/google/yamlfmt) tool under the hood.
+To ensure a consistent format for YAML files, code formatters can be utilized. We utilize the [yamlfmt](https://github.com/google/yamlfmt) tool for this purpose.
 
 ```shell
 make format

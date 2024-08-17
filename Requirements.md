@@ -1,4 +1,4 @@
-These are the tools needed to take advantage of the full potential of this skeleton package.
+These tools are necessary to fully utilize this skeleton package.
 
 ## Required
 

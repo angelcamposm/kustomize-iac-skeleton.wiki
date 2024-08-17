@@ -1,4 +1,4 @@
-You can lint all YAML files to check syntax and correct problems such as lines length, trailing spaces, indentation, etc. We use [yamllint](https://github.com/adrienverge/yamllint) tool under the hood.
+To ensure the proper syntax and integrity of YAML files, you can utilize the yamllint tool, which can identify and address issues like line length, trailing spaces, and indentation, ensuring your YAML files meet the required standards.
 
 ```shell
 make lint
@@ -14,7 +14,7 @@ Running linters on all resources using yamllint
 >>> lint process finished <<<
 ```
 
-This output will be printed on when lint fails.
+This output will be printed when lint fails."
 
 ```text
 Check for installed tools

@@ -1,4 +1,4 @@
-You can run security scans on your IaC YAML files to find vulnerabilities and IaC misconfigurations, SBOM discovery, Kubernetes security risks, and much more. 
+You can perform thorough security scans on your IaC YAML files to proactively identify potential vulnerabilities and misconfigurations. Furthermore, you can analyze and address Kubernetes security risks to ensure a more robust and secure infrastructure. 
 
 We use [trivy](https://github.com/aquasecurity/trivy) tool under the hood.
 
@@ -24,7 +24,7 @@ Running security scan on all resources using trivy
 
 ```
 
-This output will be printed on when [trivy](https://trivy.dev) founds any issue.
+This output will be printed when Trivy (https://trivy.dev) finds any issues.
 
 ```text
 Check for installed tools

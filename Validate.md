@@ -1,4 +1,4 @@
-To validate the resources generated through the build process with `make validate` command, we use [kubeconform](https://github.com/yannh/kubeconform) tool under the hood.
+To validate the resources generated through the build process with the `make validate` command, we use the [kubeconform](https://github.com/yannh/kubeconform) tool.
 
 ```shell
 make validate
@@ -25,7 +25,7 @@ Validating DEV overlay resources
 }
 ```
   
-This output will be printed on failed validation.
+This message will be printed if the validation fails.
 
 ```text
 Check for installed tools

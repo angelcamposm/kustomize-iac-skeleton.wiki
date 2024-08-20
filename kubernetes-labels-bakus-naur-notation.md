@@ -97,4 +97,4 @@ Basic Bakus-Naur definitions
 <underscore> ::= "_"
 ```
 
-[^1]: SemVer Bakus-Naur Form Grammar [here](https://semver.org/#backusnaur-form-grammar-for-valid-semver-versions)
+[^1]: SemVer Bakus-Naur Form Grammar can be found on his official web page.

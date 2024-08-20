@@ -32,7 +32,6 @@ The name segment is required and must be 63 characters or less.
 
 ```bnf
 <name> ::= <alphanumeric character>
-         | <semver>
 ```
 
 ### The value
@@ -49,6 +48,7 @@ The value of a label can be a valid SemVer[^1],
 <value> ::= <alphanumeric character>
           | <numeric character>
           | <semver>
+          | <empty string>
 ```
 
 ### Backus–Naur Form Grammar for Valid Labels
@@ -62,33 +62,39 @@ Basic Bakus-Naur definitions
                            | <letters>
                            | <word> <non-digit> <word>
 
-<numeric character> ::= "0"
-          | <positive number>
-          | <positive numbers>
+<numeric character> ::= <zero>
+                      | <positive number>
+                      | <positive numbers>
+
+# Rules
+
+<digit> ::= <zero>
+          | <digit excluding zero>
+
+<digits> ::= <digit>
+           | <digit> <digits>
+
+<letter> ::= <upper case letter>
+           | <lower case letter>
+
+<letters> ::= <letter>
+            | <letter> <letters>
 
 <non-digit> ::= <dash>
               | <underscore>
               | <dot>
 
+# Terminal Symbols
+
 <dash> ::= "-"
-
-<digits> ::= <digit>
-           | <digit> <digits>
-
-<digit> ::= "0" 
-        | <digit excluding zero>
 
 <digit excluding zero> ::= "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
 
 <dot> ::= "."
 
+<empty string> ::= ""
+
 <equals> ::= "="
-
-<letters> ::= <letter>
-            | <letter> <letters>
-
-<letter> ::= <upper case letter>
-           | <lower case letter>
 
 <upper case letter> ::= "A" | "B" | "C" | "D" | "E" | "F" | "G" | "H" | "I" 
                       | "J" | "K" | "L" | "M" | "N" | "O" | "P" | "Q" | "R"
@@ -101,6 +107,10 @@ Basic Bakus-Naur definitions
 <slash> ::= "/"
 
 <underscore> ::= "_"
+
+<zero> ::= "0"
 ```
+
+---
 
 [^1]: SemVer Bakus-Naur Form Grammar can be found on his official web page.     

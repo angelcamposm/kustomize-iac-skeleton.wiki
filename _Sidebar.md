@@ -1,5 +1,5 @@
 * Kubernetes
-  - [[Bakus-Naur Notation for labels|kubernetes-labels-bakus-naur-notation]]
+  - [[Bakus-Naur Form Grammar for labels|kubernetes-labels-bakus-naur-notation]]
   - [[Recommended Labels|kubernetes-recommended-labels]]
 * [[Kustomize]]
 * Basic usage

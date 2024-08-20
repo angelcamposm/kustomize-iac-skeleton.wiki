@@ -23,6 +23,9 @@ The prefix is optional. If specified, the prefix must be a DNS subdomain: a seri
 <label prefix> ::= <valid DNS domain>
 ```
 
+> [!Note]
+> The `kubernetes.io/` and `k8s.io/` prefixes are reserved for Kubernetes core components.
+
 #### The name
 
 The name segment is required and must be 63 characters or less.
@@ -34,6 +37,16 @@ The name segment is required and must be 63 characters or less.
 
 ### The value
 
+Valid label value:
+
+- must be 63 characters or less (can be empty),
+- unless empty, must begin and end with an alphanumeric character ([a-z0-9A-Z]),
+- could contain dashes (<kbd>-</kbd>), underscores (<kbd>_</kbd>), dots (<kbd>.</kbd>), and alphanumerics between.
+
+The value of a label, can be:
+
+- a valid SemVer[^1].
+
 ```bnf
 <value> ::= <alphanumeric character>
           | <numeric character>
@@ -43,18 +56,6 @@ The name segment is required and must be 63 characters or less.
 ### Backus–Naur Form Grammar for Valid Labels
 
 Below you have the Bakus-Naur form for valid keys
-
-```bnf
-<semver> ::= <version core>
-
-<version core> ::= <major> <dot> <minor> <dot> <patch>
-
-<major> ::= <numeric character>
-
-<minor> ::= <numeric character>
-
-<patch> ::= <numeric character>
-```
 
 Basic Bakus-Naur definitions
 
@@ -95,3 +96,5 @@ Basic Bakus-Naur definitions
 
 <underscore> ::= "_"
 ```
+
+[^1]: [semver.org](https://semver.org/#backusnaur-form-grammar-for-valid-semver-versions)

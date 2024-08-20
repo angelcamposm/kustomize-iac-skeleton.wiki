@@ -1,6 +1,6 @@
 * Kubernetes
-  - [[Bakus-Naur Notation for labels|bakus-naur-notation-for-kubernetes-labels]]
-  - [Recommended Labels](kubernetes/recommended-labels.md)
+  - [[Bakus-Naur Notation for labels|kubernetes-labels-bakus-naur-notation]]
+  - [[Recommended Labels|kubernetes-recommended-labels]]
 * [[Kustomize]]
 * Basic usage
   - [[Build]]

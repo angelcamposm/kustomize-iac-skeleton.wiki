@@ -43,9 +43,7 @@ Valid label value:
 - unless empty, must begin and end with an alphanumeric character ([a-z0-9A-Z]),
 - could contain dashes (<kbd>-</kbd>), underscores (<kbd>_</kbd>), dots (<kbd>.</kbd>), and alphanumerics between.
 
-The value of a label can be:
-
-- a valid SemVer[^1]
+The value of a label can be a valid SemVer[^1],
 
 ```bnf
 <value> ::= <alphanumeric character>

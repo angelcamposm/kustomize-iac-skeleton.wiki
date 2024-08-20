@@ -95,4 +95,4 @@ Basic Bakus-Naur definitions
 <underscore> ::= "_"
 ```
 
-[<a name="myfootnote1">1</a>]: SemVer Bakus-Naur Form Grammar can be found on his official web page.     
+[^1]: SemVer Bakus-Naur Form Grammar can be found on his official web page.     

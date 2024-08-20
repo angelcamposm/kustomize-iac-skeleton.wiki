@@ -1,5 +1,5 @@
 * Kubernetes
-  - [Bakus-Naur Notation for labels](https:://github.com/angelcamposm/kustomize-iac-skeleton/wiki/kubernetes/labels-bnf-notation.md)
+  - [[bakus-naur-notation-for-kubernetes-labels|Bakus-Naur Notation for labels]]
   - [Recommended Labels](kubernetes/recommended-labels.md)
 * [[Kustomize]]
 * Basic usage

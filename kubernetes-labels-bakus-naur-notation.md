@@ -3,12 +3,12 @@
 Labels are key/value pairs. 
 
 ```bnf
-<valid kubernetes label> ::= <key> <equals> <value>
+<valid Kubernetes label> ::= <key> <equals> <value>
 ```
 
 ### Keys
 
-Valid label keys have two segments: an optional prefix and name, separated by a slash (/).
+Valid label keys have two segments: an optional prefix and a name, separated by a slash (/).
 
 ```bnf
 <key> ::= <label prefix> <slash> <name>
@@ -43,9 +43,9 @@ Valid label value:
 - unless empty, must begin and end with an alphanumeric character ([a-z0-9A-Z]),
 - could contain dashes (<kbd>-</kbd>), underscores (<kbd>_</kbd>), dots (<kbd>.</kbd>), and alphanumerics between.
 
-The value of a label, can be:
+The value of a label can be:
 
-- a valid SemVer[^1].
+- a valid SemVer[^1]
 
 ```bnf
 <value> ::= <alphanumeric character>
